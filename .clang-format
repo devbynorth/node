@@ -1,6 +1,6 @@
----
+
 Language:        Cpp
-# BasedOnStyle:  Google
+# BasedOyle:  Google
 AccessModifierOffset: -1
 AlignAfterOpenBracket: Align
 AlignConsecutiveAssignments: false
